@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apk-xray"
+version = "0.0.0"
+description = "Placeholder release. The apk-xray scanner is not published yet."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "FlyPhantomFly" }]
+keywords = ["placeholder"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/FlyPhantomFly/apk-xray"
